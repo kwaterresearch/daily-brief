@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>데일리 브리핑 · 12월 9일(수) | K-water연구원</title>
+<meta name="description" content="즉시주목 1건 · 주의요망 4건 · 동향참고 3건 | 기록적 겨울 단비…대구 식수원 운문댐 저수율 40% 육박">
+<meta property="og:type" content="website">
+<meta property="og:title" content="데일리 브리핑 · 12월 9일(수) | K-water연구원">
+<meta property="og:description" content="즉시주목 1건 · 주의요망 4건 · 동향참고 3건 | 기록적 겨울 단비…대구 식수원 운문댐 저수율 40% 육박">
+<meta property="og:url" content="https://kwaterresearch.github.io/daily-brief/archive/2026-12-09.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  /* 항상 밝은 테마(v4.9): 주요 독자가 고령층이라 OS 다크모드를 따라가지 않는다. color-scheme도 light로 고정해
+     오디오 컨트롤·버튼 같은 UA 위젯까지 밝게 그린다. 다크 변수 블록을 되살리지 말 것. */
+  :root { color-scheme:light; --bg:#ffffff; --surface:#ffffff; --ink:#16191d; --ink2:#333a43; --muted:#6e7681;
+          --line:#dcd9d3; --accent:#0b2a5b; --accent-soft:#e9eef7; --link:#1f5fbf; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { scroll-padding-top:64px; }
+  body { font-family:'Pretendard','Malgun Gothic','Noto Sans KR',sans-serif; background:var(--bg);
+         margin:0; color:var(--ink); -webkit-font-smoothing:antialiased; word-break:keep-all; }
+  a { color:var(--link); }
+  .bar { position:sticky; top:0; z-index:10; background:color-mix(in srgb, var(--surface) 88%, transparent);
+         backdrop-filter:saturate(1.4) blur(10px); border-bottom:1px solid var(--line); }
+  .bar-in { max-width:760px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:10px; }
+  .brand { color:var(--ink); text-decoration:none; font-size:17px; letter-spacing:-0.2px; }
+  .brand b { color:var(--accent); font-weight:800; }
+  .bar-tag { font-size:14px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:2px 8px; }
+  .bar-nav { margin-left:auto; display:flex; gap:4px; align-items:center; }
+  .bar-nav a { font-size:17px; color:var(--ink2); text-decoration:none; padding:8px 12px; border-radius:999px; }
+  .bar-nav a:hover { background:var(--accent-soft); color:var(--accent); }
+  .bar-listen { display:none; }
+  body:has(.audio-player) .bar-listen { display:inline-block; color:var(--accent); font-weight:700; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 20px 56px; }
+  .masthead { padding:8px 4px 4px; }
+  .kicker { font-size:15px; font-weight:700; letter-spacing:1.6px; color:var(--accent); }
+  .mh-top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+  .mh-credit { font-size:15px; line-height:1.5; font-weight:600; color:var(--ink2); text-align:right; }
+  .masthead h1 { font-size:40px; line-height:1.15; margin:6px 0 8px; letter-spacing:-1px; font-weight:800; }
+  .masthead h1 small { font-size:18px; font-weight:600; color:var(--muted); letter-spacing:0; margin-left:6px; }
+  .mh-meta { font-size:17px; color:var(--ink2); line-height:1.7; }
+  .mh-sub { font-size:16px; color:var(--muted); margin:6px 0 0; line-height:1.6; }
+  .mix { margin-top:22px; }
+  .mix-bar { display:flex; height:8px; border-radius:999px; overflow:hidden; gap:2px; background:var(--line); }
+  .mix-bar span { background:var(--pc); }
+  .mix-legend { display:flex; flex-wrap:wrap; gap:4px 16px; margin-top:10px; font-size:17px; color:var(--ink2); }
+  .mix-legend .dot { width:8px; height:8px; border-radius:50%; display:inline-block; background:var(--pc); margin-right:6px; }
+  .mix-legend b { color:var(--pc); }
+  .mix-legend .total { margin-left:auto; color:var(--muted); }
+  /* 일일 지수 2종을 한 칸에(v5.0 — 사용자 요청). 칸 하나 안에 지표가 한 줄씩 쌓이고 그 사이만 선으로 나눈다.
+     마크업(.gauges > .gauge > .g-top/.g-num/.g-track/.g-basis)은 v4.6과 같아서 --restyle-archive로
+     지난 페이지에도 그대로 적용된다 — 클래스 이름을 바꾸지 말 것. */
+  .gauges { margin-top:16px; background:var(--surface); border:1px solid var(--line); border-radius:12px;
+            padding:2px 16px; }
+  .gauge { display:grid; grid-template-columns:1fr auto; align-items:center; column-gap:10px; padding:10px 0; }
+  .gauge + .gauge { border-top:1px solid var(--line); }
+  .g-top { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 10px; font-size:16px; }
+  .g-label { font-weight:700; color:var(--ink2); }
+  .delta { font-size:14px; } .delta.up { color:#d23b3b; } .delta.down { color:#2f9455; } .delta.same { color:var(--muted); }
+  .g-num { display:flex; align-items:baseline; gap:4px; }
+  .g-value { font-size:22px; font-weight:800; line-height:1; color:var(--bc); letter-spacing:-0.5px; }
+  .g-max { font-size:13px; color:var(--muted); }
+  .g-band { margin-left:6px; font-size:14px; font-weight:700; color:var(--bc);
+            border:1px solid var(--bc); border-radius:999px; padding:0 8px; }
+  .g-track { grid-column:1 / -1; position:relative; height:5px; border-radius:999px; background:var(--line); margin-top:8px; }
+  .g-fill { height:100%; border-radius:999px; background:var(--bc); }
+  .g-track i { position:absolute; top:-2px; width:1px; height:9px; background:var(--muted); opacity:0.45; }
+  .g-basis { grid-column:1 / -1; font-size:15px; color:var(--muted); margin-top:6px; line-height:1.5; }
+  .audio-player { margin-top:14px; background:var(--accent); color:#fff; border-radius:14px;
+                  padding:14px 16px; display:flex; align-items:center; gap:14px; }
+  .ap-icon { font-size:22px; width:42px; height:42px; border-radius:50%; flex:none;
+             background:rgba(255,255,255,0.14); display:flex; align-items:center; justify-content:center; }
+  .ap-body { flex:1; min-width:0; }
+  .ap-title { font-size:18px; font-weight:700; margin-bottom:8px; }
+  .audio-player audio { width:100%; height:40px; }
+  .section-title { display:flex; align-items:baseline; gap:10px; margin:40px 4px 14px; font-size:24px;
+                   font-weight:800; letter-spacing:-0.4px; color:var(--pc); }
+  .st-count { font-size:16px; font-weight:700; color:var(--pc); background:var(--pbg);
+              border:1px solid var(--pbd); border-radius:999px; padding:1px 9px; }
+  .st-desc { font-size:16px; font-weight:500; color:var(--muted); letter-spacing:0; }
+  .brief-card { background:var(--surface); border:1px solid var(--line); border-top:3px solid var(--pc);
+                border-radius:14px; padding:20px 22px 16px; margin-bottom:14px; }
+  .card-head { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+  .card-no { font-size:17px; font-weight:800; color:var(--pc); margin-right:4px; font-variant-numeric:tabular-nums; }
+  .badge { font-size:15px; padding:4px 12px; border-radius:999px; border:1px solid var(--line); color:var(--ink2); }
+  .badge-cat { background:var(--accent-soft); border-color:transparent; color:var(--accent); font-weight:600; }
+  .card-title { font-size:23px; line-height:1.45; margin:0 0 10px; font-weight:750; letter-spacing:-0.3px; }
+  .card-summary { font-size:19px; line-height:1.8; color:var(--ink2); margin:0 0 14px; }
+  .insight-box { background:var(--pbg); border-radius:10px; padding:12px 16px; border-left:3px solid var(--pc); }
+  .insight-label { font-size:16px; font-weight:800; color:var(--pc); letter-spacing:0.3px; margin-bottom:4px; }
+  .insight-box p { margin:0; font-size:19px; line-height:1.8; color:var(--ink); }
+  .follow-up { margin-top:10px; font-size:17px; color:var(--ink2); display:flex; gap:8px; align-items:center; }
+  .follow-up span { font-size:15px; font-weight:700; color:var(--pc); border:1px solid var(--pbd);
+                    border-radius:999px; padding:1px 8px; }
+  .card-meta { display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:16px;
+               color:var(--muted); margin-top:14px; }
+  .card-meta .media { font-weight:700; color:var(--ink2); }
+  .src-link { margin-left:auto; text-decoration:none; font-weight:700; color:var(--accent);
+              background:var(--accent-soft); border-radius:999px; padding:10px 18px; }
+  .src-link:hover { filter:brightness(0.96); }
+  .fb-box { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); display:flex;
+            gap:6px; align-items:center; flex-wrap:wrap; }
+  .fb-label { font-size:16px; color:var(--muted); margin-right:auto; }
+  .fb-btn { font-family:inherit; font-size:17px; padding:11px 18px; border-radius:999px;
+            border:1px solid var(--line); background:transparent; color:var(--ink2); cursor:pointer; }
+  .fb-btn:hover { background:var(--accent-soft); color:var(--accent); border-color:transparent; }
+  .footer { text-align:center; font-size:15px; color:var(--muted); margin-top:32px; line-height:1.7; }
+  #kw-credit-footer { text-align:center; padding:22px 16px 30px; border-top:1px solid var(--line);
+                      background:var(--surface); }
+  .cr-main { font-size:17px; color:var(--ink2); font-weight:600; }
+  .cr-main b { color:var(--accent); }
+  .cr-sub { font-size:15px; color:var(--muted); margin-top:6px; }
+  @media (max-width:520px) {
+    .bar-in { padding:8px 14px; }
+    .brand { font-size:16px; }
+    .bar-nav a { padding:6px 7px; }
+    .wrap { padding:20px 14px 40px; }
+    .masthead h1 { font-size:32px; }
+    .mh-credit { font-size:14px; }
+    .brief-card { padding:16px 16px 12px; }
+    .card-title { font-size:22px; }
+    .card-summary { font-size:19px; }
+    .insight-box p { font-size:19px; }
+    .fb-label { flex-basis:100%; }
+    .mix-legend .total { margin-left:0; }
+  }
+  @media print {
+    body { background:#fff; color:#000; }
+    .bar, .audio-player, .fb-box, #kw-credit-footer { display:none !important; }
+    .brief-card, .gauge { break-inside:avoid; page-break-inside:avoid; }
+    .section-title { break-after:avoid; page-break-after:avoid; }
+    .src-link { background:none; padding:0; }
+  }
+
+  .p1{--pc:#c4161c;--pbg:#fdf0f0;--pbd:#f2c4c6;}
+  .p2{--pc:#a86200;--pbg:#fdf6e7;--pbd:#efd6a0;}
+  .p3{--pc:#1d7a3a;--pbg:#eef8f1;--pbd:#b9e0c5;}
+  .b-calm{--bc:#6b7280;}
+  .b-normal{--bc:#1f4f99;}
+  .b-watch{--bc:#9a6b00;}
+  .b-alert{--bc:#b85300;}
+  .b-crit{--bc:#c4161c;}
+</style>
+</head>
+<body>
+  <header class="bar">
+    <div class="bar-in">
+      <a class="brand" href="../">K-water연구원 <b>Daily Brief</b></a><span class="bar-tag">지난 브리핑</span>
+      <nav class="bar-nav">
+        <a class="bar-listen" href="#listen">🎧 듣기</a>
+        <a id="nav-prev" title="이전 날" hidden>‹ 이전</a>
+        <a href="../calendar.html">달력</a>
+        <a id="nav-next" title="다음 날" hidden>다음 ›</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" data-fb-date="2026-12-09">
+    <section class="masthead">
+      <div class="mh-top">
+        <div class="kicker">DAILY BRIEF · K-water연구원</div>
+        <div class="mh-credit">경영연구소 발행<br>AI연구소 개발</div>
+      </div>
+      <h1>12월 9일 수요일<small>2026</small></h1>
+      <div class="mh-meta">오전 09:46 생성 · 수록 기간 어제(2026-12-08)</div>
+      <p class="mh-sub">매일 아침, 국내외 주요 이슈와 시사점을 간추려 전달합니다. 본 자료는 생성형 AI를 통해 자동 작성되었습니다.</p>
+      <div class="mix">
+        <div class="mix-bar"><span class="p1" style="flex:1"></span><span class="p2" style="flex:4"></span><span class="p3" style="flex:3"></span></div>
+        <div class="mix-legend"><span class="p1"><span class="dot"></span>즉시주목 <b>1</b></span><span class="p2"><span class="dot"></span>주의요망 <b>4</b></span><span class="p3"><span class="dot"></span>동향참고 <b>3</b></span><span class="total">총 8건</span></div>
+      </div>
+      <div class="gauges"><div class="gauge b-normal">
+              <div class="g-top"><span class="g-label">오늘의 이슈 강도</span><span class="delta same">전일과 같음</span></div>
+              <div class="g-num"><span class="g-value">40</span><span class="g-max">/100</span>
+                <span class="g-band">보통</span></div>
+              <div class="g-track"><div class="g-fill" style="width:40%"></div><i style="left:85%"></i><i style="left:65%"></i><i style="left:45%"></i><i style="left:25%"></i></div>
+              <div class="g-basis">근거 · 겨울 폭우·폭설 지속…운문댐 저수율 40% 육박</div>
+            </div><div class="gauge b-normal">
+              <div class="g-top"><span class="g-label">K-water 연관도</span><span class="delta down">전일 대비 ▼10</span></div>
+              <div class="g-num"><span class="g-value">40</span><span class="g-max">/100</span>
+                <span class="g-band">보통</span></div>
+              <div class="g-track"><div class="g-fill" style="width:40%"></div><i style="left:85%"></i><i style="left:65%"></i><i style="left:45%"></i><i style="left:25%"></i></div>
+              <div class="g-basis">근거 · 겨울 폭우·폭설 지속…운문댐 저수율 40% 육박</div>
+            </div></div>
+      <!--AUDIO_INJECT_HERE-->
+    </section>
+    <h2 class="section-title p1"><span class="st-name">즉시주목</span><span class="st-count">1</span><span class="st-desc">긴급도·중요도 모두 높음</span></h2>
+<article class="brief-card p1" data-fb-no="1" data-fb-cat="E" data-fb-tags="가뭄·저수">
+  <div class="card-head">
+    <span class="card-no">01</span>
+    <span class="badge badge-cat">기후·에너지·환경</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">기록적 겨울 단비…대구 식수원 운문댐 저수율 40% 육박</h3>
+  <p class="card-summary">대구·경북에 연일 겨울비가 내리면서 대구 주요 식수원인 청도 운문댐 저수율이 8일 오전 9시 기준 39%를 기록했다. 이는 비가 내리기 전인 4일(29.4%)보다 9.6%p 오른 수치이며, 저수량은 나흘 만에 1,500여만㎥ 늘었다. 지난 5일 대구 일강수량은 58.5㎜로 69년 만에 12월 최고 기록을 경신했으나, 대구의 최근 1년 누적 강수량은 여전히 평년의 73.4% 수준이다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>운문댐 저수율이 나흘 새 29.4%에서 39%로 오르고 영천댐(49.7%)·임하댐(48.9%)도 함께 상승하면서, 경북권 가뭄 국면은 반등세로 돌아섰다. 다만 12월 기준 대구·경북 14개 시군구가 &#x27;주의&#x27;, 8개 시군구가 &#x27;경계&#x27; 단계에 머물러 있다. 대구의 1년 누적 강수량도 평년의 73.4%에 그쳐, 단기간의 저수량 증가로 누적 부족분이 해소됐다고 보기는 어렵다. 강우가 소강상태로 바뀐 뒤의 저수율 추이에 따라 생활·공업용수 공급 조정 단계의 완화 시점이 결정될 가능성이 있다.</p>
+  </div>
+  <div class="follow-up"><span>후속 모니터링</span>지속 모니터링 필요</div>
+  <div class="card-meta">
+    <span class="media">뉴시스</span><span class="sep">·</span><span>2026.12.08 09:52</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOOF9udUFFbG13X1RaNkJoWHZMRmVYc3dmU0Jia1ZVc2FuSGZxbU10MjJkNmwzdzVtb3M4SWJrRVVZZkJ6b2FkX0piZncxUm9obHZiV2hnWmNoSUJycmxZR9IBeEFVX3lxTE1sYnFJVGhQUmpYNEE4MmMtd0szQ2JBakY0MkNORDN4TlZWekVVR1plRGdGaHJZWFlZZXNEMTBkNy1IS1pLUzhDOVBLNV9kTUl5c2xXMkktQW1faUJjMVcwaHBDS3ZyOEhtRm8yY1BvWlZHSnpxT3p5Mw?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article><h2 class="section-title p2"><span class="st-name">주의요망</span><span class="st-count">4</span><span class="st-desc">긴급도 또는 중요도 높음</span></h2>
+<article class="brief-card p2" data-fb-no="2" data-fb-cat="E" data-fb-tags="극한기상·재해">
+  <div class="card-head">
+    <span class="card-no">02</span>
+    <span class="badge badge-cat">기후·에너지·환경</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">전국에 비, 동쪽에 눈…강원 산지 최대 70cm 이상</h3>
+  <p class="card-summary">대설특보가 발효된 강원 북부 산지에 모레까지 최대 70cm 넘는 눈이 쌓이고, 강원·경북에는 최대 80~100mm 이상의 비가 예상된다. 그 밖의 전국에도 5~30mm의 비가 내렸다 그치기를 반복할 전망이다. 이번 주 후반부터 기온이 떨어져 주말 서울 0도, 다음 주에는 영하권에 들 것으로 예보됐다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>강원·경북에 최대 80~100mm 이상의 추가 강우가 예보되면서 경북권 댐의 저수율 반등세가 이어질 여건이 형성됐다. 강원 북부 산지에 최대 70cm 이상 쌓일 적설은 해빙기 유입량으로 이어지는 수원이 될 수 있다. 같은 기간 기온은 주말 서울 0도, 다음 주 영하권으로 내려갈 전망이다. 이에 따라 운영 초점이 강우 대응에서 동절기 시설·관로 동결 대비로 옮겨가는 시점과 겹칠 가능성이 있다.</p>
+  </div>
+  
+  <div class="card-meta">
+    <span class="media">KBS 뉴스</span><span class="sep">·</span><span>2026.12.09 09:01</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRTZmNTFxQjZuRUozZHhicDZadGxRcDkzNUdkTjlNN1dnM3lCbThGQUVpbFgxS1hScXkxZGRGTXJ6RXl5aFdWdVJCNVZJcVd3WFB5cXBzMkUwUEU?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article>
+<article class="brief-card p2" data-fb-no="3" data-fb-cat="F" data-fb-tags="노동·임금">
+  <div class="card-head">
+    <span class="card-no">03</span>
+    <span class="badge badge-cat">사회·제도</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">철도노조 총파업 D-2…&quot;교섭 진전 없으면 10일 시행&quot;</h3>
+  <p class="card-summary">전국철도노동조합이 안전 인력 충원과 공정한 승진제도 마련을 요구하며, 교섭이 타결되지 않으면 10일 오전 9시부터 총파업에 들어간다고 밝혔다. 노조는 지난 10월 14일 3차 본교섭 결렬 이후 쟁의를 결정했으며, 철도공사가 기획재정부의 인력 통제 기조 뒤에 숨어 교섭을 방관하고 있다고 비판했다. 지난 9월 코레일과 SR이 통합된 상태여서 파업이 현실화하면 운행 차질이 더 커질 수 있다는 관측이 나온다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>철도노조는 9일간의 안전 운행 투쟁 기간에 열차 지연이 잇따른 것을 인력 부족의 근거로 제시하고, 정부의 인력 통제 기조를 교섭 지연 요인으로 지목했다. 이로써 공공기관의 정원 관리와 현장 안전 인력 기준이 노사 쟁점으로 부각되고 있다. 24시간 운영 시설을 보유한 공공기관 전반으로 안전 인력 산정 기준과 정원 운영 방식에 대한 논의가 확산될 가능성이 있으며, 10일 파업의 현실화 여부와 정부 대응을 참고할 수 있다.</p>
+  </div>
+  
+  <div class="card-meta">
+    <span class="media">연합뉴스</span><span class="sep">·</span><span>2026.12.08 13:06</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMMDcxeEJreFhqWnBaYzRhRWVTWEVXb3RMVkVWeHZwQmg5R3otYXdHcTFHU1Q4Vmx1M1lENkZnWDR3OEtldjZ0OC1ZUmxPRWUteDdUQ1BXR3V2WWvSAWBBVV95cUxPakdtNnFza1NkVTBCcXhybWNwUVlWODhoek02REM5OUV2UGVPaGJuRVZkYXlhZUhDbjBqeXJVR29sQ1FVM0hLN1NqVEpPVjZDcE5RdG9fTFFHV29fWDQ5ZEM?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article>
+<article class="brief-card p2" data-fb-no="4" data-fb-cat="D" data-fb-tags="">
+  <div class="card-head">
+    <span class="card-no">04</span>
+    <span class="badge badge-cat">기술·혁신</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">NHN페이코서 고객 570만 명 정보 유출‥금감원 현장조사 착수</h3>
+  <p class="card-summary">간편결제 플랫폼 NHN페이코에서 해킹으로 개인 회원 약 570만 명과 가맹점 회원 약 36만 명의 생년월일, 계좌번호, 암호화된 휴대전화번호 등이 유출돼 금융감독원이 현장 조사에 착수했다. 해킹 공격은 지난달 29일부터 시작됐으며, 회사는 이달 6일 오후 유출 사실을 인지하고 외부 서버와의 통신을 차단했다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>NHN페이코는 지난달 29일 시작된 인프라 공격을 이달 6일에야 인지했고, 그 사이 600만 명이 넘는 회원 정보가 유출됐다. 이는 침입 이후 탐지까지의 지연이 피해 규모를 키운다는 점을 보여준다. 디지털 트윈·AI 정수장·스마트 관망 등 원격 운영 기반이 넓어질수록, 침입 탐지·대응 체계가 기술 경쟁력과 해외 수출 시 신뢰도를 좌우하는 요소가 될 가능성이 있다.</p>
+  </div>
+  
+  <div class="card-meta">
+    <span class="media">MBC 뉴스</span><span class="sep">·</span><span>2026.12.08 14:31</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article>
+<article class="brief-card p2" data-fb-no="5" data-fb-cat="A" data-fb-tags="지정학·분쟁">
+  <div class="card-head">
+    <span class="card-no">05</span>
+    <span class="badge badge-cat">지정학·국제정세</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">사우디 리야드 초고층 &#x27;킹덤타워&#x27; 피격…친이란 후티 사전 경고</h3>
+  <p class="card-summary">사우디아라비아 수도 리야드의 초고층 건물 킹덤타워가 피격됐으며, 친이란 무장세력 후티가 이에 앞서 경고를 한 것으로 전해졌다. 한편 이란은 지난 2월 미국·이스라엘과의 전쟁으로 가스 시설이 손상되고 미국의 해상봉쇄가 이어지는 가운데, 연료 절약을 위해 9일을 전국 공휴일로 지정했다. 이란국영가스공사는 한겨울 가스 부족분이 하루 4억 3천만㎥까지 불어날 수 있다고 경고했다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>친이란 세력의 공격이 사우디 수도 리야드까지 이어졌다. 같은 시기 이란은 가스 시설 손상과 미국의 해상봉쇄로 연료 수출이 막히고 하루 최대 4억 3천만㎥의 가스 부족이 우려되는 상황이다. 역내 긴장이 국제 에너지 가격의 변동성을 키우면, 국내 전기요금 여건을 거쳐 취수·정수·송수 공정의 전력비 부담에 영향을 줄 가능성이 있다.</p>
+  </div>
+  
+  <div class="card-meta">
+    <span class="media">뉴스1</span><span class="sep">·</span><span>2026.12.09 08:05</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KVFVYY292c25HY3hqc3B4RnR0X0g3RjhTWGxCSkVzbTM0Qk52VnFKVVdlM3cwd19FcF9oSWJ6ckVYQ2VabHczcWNYTGJxNWN6ZDN2bFRhOEE1NWVMS0F5aVRR?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article><h2 class="section-title p3"><span class="st-name">동향참고</span><span class="st-count">3</span><span class="st-desc">흐름 파악용</span></h2>
+<article class="brief-card p3" data-fb-no="6" data-fb-cat="A" data-fb-tags="">
+  <div class="card-head">
+    <span class="card-no">06</span>
+    <span class="badge badge-cat">지정학·국제정세</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">독일 극우당, 전후 첫 주정부 집권</h3>
+  <p class="card-summary">독일 작센안할트 주의회에서 극우 독일대안당(AfD)의 울리히 지크문트 원내대표가 2차 투표에서 83명 중 44명의 지지를 얻어 주총리로 선출됐다. 제2차 세계대전 이후 극우 정당이 주정부를 이끄는 것은 처음이다. 기성 정당에서 이탈표가 나오면서 AfD와의 협력을 거부해 온 &#x27;방화벽&#x27; 전략이 타격을 입었다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>AfD는 9월 주의회 선거에서 43.8%를 득표해 제1당에 올랐고, 이번 투표에서는 보유 의석(39석)보다 5표 많은 지지를 얻어 집권에 이르렀다. 유럽 최대 경제국의 정치 지형 변화로서, 해외 협력과 기술 수출 대상 시장의 정책 환경을 가늠할 때 참고할 수 있는 동향이다.</p>
+  </div>
+  
+  <div class="card-meta">
+    <span class="media">경향신문</span><span class="sep">·</span><span>2026.12.08 21:49</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FMy1ZUU5LX1BxZ3YwdXJqS1doc1d3SUtJT2hCUFBIVW85bEozT1dIU2dfNVdEaXo3NWx2UlQyZWdHSkV4MmE4UjBfSzNBeVI1Q05haEhHQ0JCdw?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article>
+<article class="brief-card p3" data-fb-no="7" data-fb-cat="B" data-fb-tags="탄소규제·ESG">
+  <div class="card-head">
+    <span class="card-no">07</span>
+    <span class="badge badge-cat">정치·정책</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">&quot;탄소 6000만 톤 감축·13.4조 신산업 육성&quot;…해수부, &#x27;탄소중립 항만&#x27; 대전환</h3>
+  <p class="card-summary">해양수산부가 9일 경제관계장관회의에서 &#x27;탄소중립 항만 구축 전략&#x27;을 발표했다. 2035년까지 울산·대산·평택당진·동해·부산항 등 5개 항만에 청정에너지 터미널 11선석을 구축하고, 해상풍력 지원 부두를 17선석으로 늘리는 것이 골자다. 해수부는 이를 통해 2035년 기준 연간 6,000만t의 탄소 감축과 13조 4,000억원 규모의 신산업 육성을 기대하고 있으며, 내년 중 &#x27;탄소중립 항만 지원법&#x27; 제정을 추진한다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>청정수소·암모니아 공급 기반이 5개 항만에서 이후 새만금항 등으로 확대되면 수소 유통 인프라가 넓어져, 그린수소 사업의 수요처와 물류 여건이 개선될 가능성이 있다. 또 내년부터 항만 설계파 재현기간을 50년에서 100년으로 높이는 등 기후전망을 반영해 설계기준을 상향하는 흐름은 수변 인프라의 설계 기준 논의에도 참고할 수 있다.</p>
+  </div>
+  
+  <div class="card-meta">
+    <span class="media">뉴스1</span><span class="sep">·</span><span>2026.12.09 08:00</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE94OE5LcWxXdTNUOXA0SU5IWVhzSUkzeW10VzhUWDVQQUc1Y0w2RGxXcXMzdDNWNm95V003dHpRVnIteGNwemlUUGlUa0U2dVZ4RzBpNUV4V2R4MzBHRlNV?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article>
+<article class="brief-card p3" data-fb-no="8" data-fb-cat="E" data-fb-tags="">
+  <div class="card-head">
+    <span class="card-no">08</span>
+    <span class="badge badge-cat">기후·에너지·환경</span>
+    <span class="badge badge-dom">국내</span>
+  </div>
+  <h3 class="card-title">“본 적 없다, 땅도 바다도 CO₂ 흡수 최저”…대기 중 증가속도 2배</h3>
+  <p class="card-summary">NASA와 캘리포니아공과대 연구진은 올해 9월 대기 중 이산화탄소 증가량이 0.849PgC로, 2016~2025년 월평균(0.445PgC)의 1.9배에 달했다고 발표했다. 역대 최강 수준의 엘니뇨로 가뭄·산불이 늘어나면서 육지와 바다의 이산화탄소 흡수량이 지난 40년 중 최저 수준에 머문 것이 원인으로 지목됐다.</p>
+  <div class="insight-box">
+    <div class="insight-label">K-water 시사점</div>
+    <p>인도네시아는 역대급 산불과 이탄 화재로 8~10월 광합성 활동 지표가 평년보다 17% 약해지는 등, 엘니뇨 영향이 가장 크게 나타난 지역으로 분석됐다. 동남아 댐 건설 사업이 진행 중인 지역에서 엘니뇨발 가뭄이 심화되면 수자원 확보·관리 수요가 커질 수 있다. 동시에 사업 현장의 기후 리스크 관리 부담도 늘어날 가능성이 있다.</p>
+  </div>
+  
+  <div class="card-meta">
+    <span class="media">한겨레</span><span class="sep">·</span><span>2026.12.08 15:25</span>
+    <a class="src-link" href="https://news.google.com/rss/articles/CBMickFVX3lxTE9JM3JiNUdieTdNcVZZTmREMm9uVUlvcTNEZV8yTklIcmRhdWh3RTEwWHBJd093cGEzM3lVTWxqR3BOcDNXNlpoX0R3RWdjRW9FM2toREh1WjRWNDRXSjctQ1EtaFd1VXQ3ODc1bXhJVnl6UQ?oc=5" target="_blank" rel="noopener">원문 보기 ↗</a>
+  </div>
+  <div class="fb-box">
+    <span class="fb-label">이 기사, 브리핑에 유용했나요?</span>
+    <button type="button" class="fb-btn" data-v="1">👍 더 보기</button>
+    <button type="button" class="fb-btn" data-v="0">보통</button>
+    <button type="button" class="fb-btn" data-v="-1">👎 그만</button>
+  </div>
+</article>
+    <div class="footer">우선순위 기준 · 즉시주목 = 긴급도 높음·중요도 높음 / 주의요망 = 긴급도 높음·중요도 낮음 or 긴급도 낮음·중요도 높음 / 동향참고 = 긴급도 낮음·중요도 낮음</div>
+  </main>
+<script>
+(function(){
+  try {
+    var DATE = "2026-12-09", JSON_URL = "./index.json", PREFIX = "./";
+    fetch(JSON_URL, {cache: 'no-store'}).then(function(r){ return r.json(); }).then(function(data){
+      var dates = (data.dates || []).slice().sort();
+      var prev = null, next = null;
+      for (var i = 0; i < dates.length; i++) {
+        if (dates[i] < DATE) { prev = dates[i]; }
+        if (dates[i] > DATE && next === null) { next = dates[i]; }
+      }
+      function fill(id, d){
+        var a = document.getElementById(id);
+        if (!a || !d) { return; }
+        a.href = PREFIX + d + '.html';
+        a.setAttribute('title', d);
+        a.hidden = false;
+      }
+      fill('nav-prev', prev);
+      fill('nav-next', next);
+    })['catch'](function(){});
+  } catch (e) {}
+})();
+</script>
+
+<div id="kw-credit-footer">
+  <div class="cr-main">📋 발행 · <b>K-water연구원 경영연구소</b></div>
+  <div class="cr-sub">개발 · K-water연구원 AI연구소</div>
+</div>
+
+
+<script>
+(function(){
+  try {
+    var EP = "https://script.google.com/macros/s/AKfycbzvRG44ieMtXA-9ZzN1nD_4MwXxK1rirbDTZCTQk14kq3Or2qfkDNYz_cfco-ri5iB5/exec";
+    var DATE = "2026-12-09";
+    function key(no){ return "kwfb:" + DATE + ":" + no; }
+    function mark(box){
+      box.innerHTML = '<span style="font-size:15px;color:#1a6e1a;">의견 감사합니다 &#10003;</span>';
+    }
+    function init(){
+      var cards = document.querySelectorAll('.brief-card');
+      for (var i = 0; i < cards.length; i++) {
+        var box = cards[i].querySelector('.fb-box');
+        if (!box) { continue; }
+        try {
+          if (localStorage.getItem(key(cards[i].getAttribute('data-fb-no')))) { mark(box); }
+        } catch (e) {}
+      }
+      document.addEventListener('click', function(ev){
+        var t = ev.target;
+        if (!t || !t.closest) { return; }
+        var btn = t.closest('.fb-btn');
+        if (!btn) { return; }
+        var card = btn.closest('.brief-card');
+        if (!card) { return; }
+        var payload = {
+          date: DATE,
+          no: card.getAttribute('data-fb-no'),
+          cat: card.getAttribute('data-fb-cat') || '',
+          tags: (card.getAttribute('data-fb-tags') || '').split(',').filter(Boolean),
+          v: parseInt(btn.getAttribute('data-v'), 10)
+        };
+        try { localStorage.setItem(key(payload.no), String(payload.v)); } catch (e) {}
+        var box = card.querySelector('.fb-box');
+        if (box) { mark(box); }
+        if (!EP) { return; }
+        try {
+          fetch(EP, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: {'Content-Type': 'text/plain;charset=UTF-8'},
+            body: JSON.stringify(payload)
+          })['catch'](function(){});
+        } catch (e) {}
+      }, false);
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
